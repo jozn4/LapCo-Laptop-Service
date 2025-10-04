@@ -1,0 +1,60 @@
+/* Labels */
+label {
+    font-weight: 600;
+    color: #0a1d5e; /* dark navy */
+    display: block;
+    margin-bottom: 6px;
+    font-size: 13px;
+    text-align: left;
+}
+
+/* Modern Navy Dropdown - no arrow symbol */
+.form-control.small-dropdown {
+    width: 100%;
+    max-width: 400px;          /* width */
+    padding: 8px 12px;
+    font-size: 14px;
+    border-radius: 12px;       
+    border: 2px solid #0a1d5e; /* navy border */
+    color: #0a1d5e;            
+    background-color: #fff;     /* white background */
+    transition: all 0.3s ease;
+    margin: 0 auto;            
+    display: block;
+    cursor: pointer;
+    appearance: none;           /* removes default dropdown arrow */
+    -webkit-appearance: none;   /* Safari */
+    -moz-appearance: none;      /* Firefox */
+}
+
+/* Focus Effect */
+.form-control.small-dropdown:focus {
+    outline: none;
+    border-color: #0a1d5e;
+    box-shadow: 0 0 4px rgba(10, 29, 94, 0.3);
+    background-color: #fff;
+}
+
+/* Dropdown Options */
+.form-control.small-dropdown option {
+    padding: 8px;
+    background-color: #fff;
+    color: #0a1d5e;
+}
+
+/* Hover for options */
+.form-control.small-dropdown option:hover {
+    background-color: #f0f4fb;
+    color: #0a1d5e;
+}
+
+/* Responsive adjustments */
+@media (max-width: 576px) {
+    .col-md-6 {
+        margin-bottom: 12px;
+    }
+
+    .form-control.small-dropdown {
+        max-width: 100%;
+    }
+}

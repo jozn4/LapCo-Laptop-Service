@@ -1,0 +1,77 @@
+
+            .card-container {
+              display: flex;
+              flex-wrap: wrap;
+              gap: 25px;
+              justify-content: center;
+            }
+
+            .service-card {
+              background: #ffffff;
+              border-radius: 12px;
+              overflow: hidden;
+              box-shadow: 0 6px 15px rgba(0, 0, 0, 0.08);
+              width: 300px;
+              transition: all 0.3s ease;
+              position: relative;
+              border: 1px solid #e6e9ef;
+            }
+
+            .service-card:hover {
+              transform: translateY(-6px);
+              box-shadow: 0 12px 25px rgba(0, 0, 0, 0.15);
+            }
+
+            .service-card img {
+              width: 100%;
+              height: 180px;
+              object-fit: cover;
+              border-bottom: 3px solid #1f3c88;
+              transition: transform 0.3s ease;
+            }
+
+            .service-card:hover img {
+              transform: scale(1.05);
+            }
+
+            .service-card-body {
+              padding: 18px;
+              text-align: center;
+              color: #333;
+            }
+
+            .service-card-title {
+              font-size: 19px;
+              font-weight: 700;
+              margin-bottom: 6px;
+              color: #1f3c88;
+            }
+
+            .service-card-text {
+              color: #555;
+              font-size: 14px;
+              margin-bottom: 4px;
+            }
+
+            .view-more-btn {
+              display: inline-block;
+              margin-top: 12px;
+              padding: 10px 20px;
+              background: #1f3c88;
+              color: #fff;
+              border: none;
+              border-radius: 6px;
+              text-decoration: none;
+              font-weight: 600;
+              font-size: 14px;
+              transition: all 0.3s ease;
+            }
+
+            .view-more-btn:hover {
+              background: #162a5c;
+              transform: scale(1.05);
+              text-decoration: none;
+              color: #fff;
+              box-shadow: 0 4px 12px rgba(0,0,0,0.2);
+            }
+         
